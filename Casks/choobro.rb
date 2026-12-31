@@ -1,6 +1,6 @@
 cask "choobro" do
-  version "0.2.6"
-  sha256 "0ff5af826568a137bd25ff37c57bd5cac2b363d1fceb92b96fdb05fd8971e1a6"
+  version "0.2.7"
+  sha256 "3ebed4e53a9c6561302d731916e2b1e19945df4ce8a432c02f83cb1dad1343ef"
 
   url "https://github.com/miguelcaravantes/choobro/releases/download/v#{version}/ChooBro-#{version}-macos-arm64.dmg"
   name "ChooBro"
